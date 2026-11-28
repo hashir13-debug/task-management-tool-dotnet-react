@@ -1,0 +1,31 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+.vs/
+TestResults/
+coverage/
+*.trx
+logs/
+*.log
+
+# Node / React
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+npm-debug.log*
+
+# SonarQube
+.sonarqube/
+.scannerwork/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
